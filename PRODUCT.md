@@ -19,4 +19,4 @@ Mobile game menus, neon arcade, soft pastel gradients.
 One control. The kite's shape tells you what the string is doing. Rivals follow the same rules. Say what is made up.
 
 ## Accessibility
-Mouse, touch, or Space. Every kite differs by pattern as well as colour. Under reduced motion the demo waits until you start. The game needs sight, and says so.
+Mouse, touch, or Space. Kites carry patterns as well as colours. Under reduced motion the demo waits until you start. The game needs sight, and says so.

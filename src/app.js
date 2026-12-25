@@ -2,7 +2,7 @@ import { Sky, fight } from './kite.js';
 import { PAPER, MINE, makeView, backdrop, flyer, kite, string, ring } from './draw.js';
 const $ = (id) => document.getElementById(id), canvas = $('sky'), g = canvas.getContext('2d'), back = document.createElement('canvas'), still = matchMedia('(prefers-reduced-motion: reduce)');
 let v, sky, playing = false, last = 0, seed = 3, trail = [], shout = null, round = 1, note = null, timer = 0, learnt = 0, stale = true;
-const held = new Set(), RIVALS = () => Math.min(7, 3 + round), LIT = { '#7a1fa2': '#cf9bf5', '#0b8f4d': '#4fd693', '#d9141e': '#ff7d78', '#ffffff': '#ffd400', '#e5007d': '#ff72b8' }, lit = (k) => { const c = PAPER[k.kind % 7][0]; return LIT[c] ?? c; };
+const held = new Set(), RIVALS = () => Math.min(7, 3 + round), LIT = { '#7a1fa2': '#cf9bf5', '#0b8f4d': '#4fd693', '#d9141e': '#ff7d78', '#ffffff': '#9be7ff', '#e5007d': '#ff72b8' }, lit = (k) => { const c = PAPER[k.kind % 7][0]; return LIT[c] ?? c; };
 /** Kites stay below the words. On a wide window the demo may fly beside them. */
 function top() { const q = canvas.getBoundingClientRect(), b = document.querySelector('header').getBoundingClientRect().bottom - q.top; return playing || v.wide < 1 ? Math.max(0.6, Math.min(0.92, 1 - b / q.height - 0.06)) : 0.92; }
 function size() { const q = canvas.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); canvas.width = back.width = Math.max(1, Math.round(q.width * d)); canvas.height = back.height = Math.max(1, Math.round(q.height * d)); v = makeView(canvas); backdrop(back, v); if (sky) sky.fit(v.wide, top()); else fresh(); trail = []; stale = true; }

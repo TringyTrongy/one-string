@@ -124,7 +124,7 @@ A saturated festival palette over one very dark violet. Page colours are custom 
 | Rival 4 | #ff6a13 | #5b1a8b | stripe | #ff6a13 |
 | Rival 5 | #7a1fa2 | #ffd400 | eye | #cf9bf5 |
 | Rival 6 | #d9141e | #ffffff | moon | #ff7d78 |
-| Rival 7 | #ffffff | #e5007d | cross | #ffd400 |
+| Rival 7 | #ffffff | #e5007d | cross | #9be7ff |
 
 ### Named Rules
 
